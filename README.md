@@ -16,6 +16,8 @@ The couple scene includes the Sanskrit Ganesh verse, invitation, Jinali, Pranit,
 
 The illustrations are stored as `assets/event-*.jpg`. The date button saves both days to the calendar.
 
+The closing scene shows the supplied Umrala, Gujarat location and a **Get directions** link using a cross-platform Google Maps URL. Its two remaining actions save the dates and share the invitation.
+
 The loading screen and Ganpati intro use the same cursive **JP** wordmark. Its script font is bundled in `assets/great-vibes.ttf` so the logo works in a directly opened HTML file; the font license is in `assets/OFL-Great-Vibes.txt`.
 
 The final RSVP scene offers a bilingual **Yes, I'll be there** action. It opens WhatsApp with a message addressed to the host and ready to send. Guests confirm the message in WhatsApp; a static GitHub Pages site cannot submit it on their behalf.
@@ -30,4 +32,4 @@ The named slots in `index.html` load these files from `assets/`:
 - `couple-walking.png`: tiny animated bride and groom
 - `mandap-garden.png`: closing garden scene
 
-If a layer cannot load, the existing painted palace scene beneath it remains visible. Music begins when a visitor taps **Open invitation with music**, which satisfies mobile browser playback rules. Venue details remain to be confirmed.
+If a layer cannot load, the existing painted palace scene beneath it remains visible. Music begins when a visitor taps **Open invitation with music**, which satisfies mobile browser playback rules.
