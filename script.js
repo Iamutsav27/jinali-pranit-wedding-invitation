@@ -20,7 +20,10 @@
     (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
     (navigator.connection && navigator.connection.saveData);
   let language = 'en';
-  let currentIndex = Math.max(0, sceneIds.indexOf(location.hash.slice(1)));
+  const sceneIndexFromHash = () => sceneIds.indexOf(
+    location.hash.slice(1) === 'families' ? 'couple' : location.hash.slice(1)
+  );
+  let currentIndex = Math.max(0, sceneIndexFromHash());
   let activeScene = scenes[currentIndex];
   let navigationLocked = false;
   let gateProgress = 0;
@@ -292,6 +295,9 @@
     });
   }
   setInitialPage(currentIndex);
+  if (location.hash === '#families') {
+    try { history.replaceState(null, '', '#couple'); } catch (_) {}
+  }
   dots.forEach((dot, index) => dot.addEventListener('click', event => {
     event.preventDefault();
     goTo(index);
@@ -347,7 +353,10 @@
     goTo(currentIndex + direction);
   });
   function handleHashChange() {
-    const index = sceneIds.indexOf(location.hash.slice(1));
+    const index = sceneIndexFromHash();
+    if (location.hash === '#families') {
+      try { history.replaceState(null, '', '#couple'); } catch (_) {}
+    }
     resetNativeScroll();
     requestAnimationFrame(resetNativeScroll);
     if (index < 0 || index === currentIndex) return;
