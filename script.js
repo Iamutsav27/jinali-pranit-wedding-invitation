@@ -445,8 +445,7 @@
       'BEGIN:VEVENT','UID:jinali-pranit-wedding-20270125@example.com',
       'DTSTAMP:20261118T000000Z','DTSTART;VALUE=DATE:20270125',
       'DTEND;VALUE=DATE:20270127','SUMMARY:Jinali and Pranit Wedding Celebrations',
-      'LOCATION:Umrala\\, Gujarat 364330',
-      'DESCRIPTION:25 Jan - Ganesh Pooja 3:00 PM\\nMandap Muhurt 4:00 PM\\nRaas Garba 9:00 PM\\n26 Jan - Varmala 11:30 AM\\nHast-melap 12:53 PM\\nLocation - Umrala, Gujarat 364330',
+      'DESCRIPTION:25 Jan - Ganesh Pooja 3:00 PM\\nMandap Muhurt 4:00 PM\\nRaas Garba 9:00 PM\\n26 Jan - Varmala 11:30 AM\\nHast-melap 12:53 PM',
       'END:VEVENT','END:VCALENDAR'
     ].join('\r\n');
     const url = URL.createObjectURL(new Blob([ics], {type:'text/calendar'}));

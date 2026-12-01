@@ -16,7 +16,7 @@ The couple scene includes the Sanskrit Ganesh verse, invitation, Jinali, Pranit,
 
 The illustrations are stored as `assets/event-*.jpg`. The date button saves both days to the calendar.
 
-The closing scene shows the supplied Umrala, Gujarat location and a **Get directions** link using a cross-platform Google Maps URL. Its two remaining actions save the dates and share the invitation.
+The closing scene shows only a **Get directions** link using the supplied map pin and a cross-platform Google Maps URL. Its two other actions save the dates and share the invitation. The town name and PIN code are not shown in the invitation or calendar file.
 
 The loading screen and Ganpati intro use the same cursive **JP** wordmark. Its script font is bundled in `assets/great-vibes.ttf` so the logo works in a directly opened HTML file; the font license is in `assets/OFL-Great-Vibes.txt`.
 
