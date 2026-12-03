@@ -20,7 +20,7 @@ The closing scene shows only a **Get directions** link using the supplied map pi
 
 The loading screen and Ganpati intro use the same cursive **JP** wordmark. Its script font is bundled in `assets/great-vibes.ttf` so the logo works in a directly opened HTML file; the font license is in `assets/OFL-Great-Vibes.txt`.
 
-The final RSVP scene offers a bilingual **Yes, I'll be there** action. It opens WhatsApp with a message addressed to the host and ready to send. Guests confirm the message in WhatsApp; a static GitHub Pages site cannot submit it on their behalf.
+The final RSVP scene offers a bilingual **Yes, I'll be there** action. It opens WhatsApp with a message addressed to the host and ready to send. Guests confirm the message in WhatsApp; a static GitHub Pages site cannot submit it on their behalf. The same scene invites guests to select 5–10 candid photos of Jinali, Pranit, or both and opens the supplied Dropbox File Request for upload. The suggested photo count is guidance for guests; Dropbox handles the uploads.
 
 ## Artwork slots
 
