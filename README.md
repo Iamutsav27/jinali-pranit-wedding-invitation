@@ -16,6 +16,7 @@ The couple scene includes the Sanskrit Ganesh verse, invitation, Jinali, Pranit,
 | Hast-melap | Tuesday, 26 January 2027 | 11:39 AM |
 
 The illustrations are stored as `assets/event-*.jpg`. The date button saves both days to the calendar.
+The Haldi page includes a compact bilingual yellow dress-code note.
 
 The closing scene shows only a **Get directions** link using the supplied map pin and a cross-platform Google Maps URL. Its two other actions save the dates and share the invitation. The town name and PIN code are not shown in the invitation or calendar file.
 

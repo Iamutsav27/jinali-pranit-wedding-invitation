@@ -138,6 +138,7 @@ body:not(.entered){overflow:hidden}
 .event-haldi .scene-shade{background:linear-gradient(#4b2a10c7 0%,#542d10b3 39%,#52300c20 67%,transparent 84%)}
 .event-haldi .event-number,.event-haldi .event-kicker{color:#fff4d8}
 .event-haldi .event-time{background:#5b330d5e}
+.event-haldi .haldi-dress-code{max-width:min(95%,350px);margin-top:clamp(5px,1dvh,10px);padding:7px 14px;border:1px solid #f6dc9faa;border-radius:99px;background:#4a2a16ce;color:#fff5dc;font-size:clamp(.92rem,3.5vw,1.13rem);font-weight:600;line-height:1.12;letter-spacing:.015em;box-shadow:0 4px 18px #2d170b4f}
 .event-content{top:5%;height:54%;gap:clamp(5px,1dvh,11px)}
 .event-number{font:600 clamp(.78rem,2.5vw,1rem)/1 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:#e8c887}
 .event-kicker{font:400 clamp(1.45rem,5.8vw,2.4rem)/1.1 "Great Vibes Local","Great Vibes",cursive;color:#ffdfa2}
@@ -152,6 +153,7 @@ body:not(.entered){overflow:hidden}
 .event-content .reveal:nth-child(4){transition-delay:.24s}
 .event-content .reveal:nth-child(5){transition-delay:.32s}
 .event-content .reveal:nth-child(6){transition-delay:.4s}
+.event-content .reveal:nth-child(7){transition-delay:.48s}
 .closing .content-zone{top:4%;height:66%;gap:clamp(5px,.8dvh,10px)}
 .closing-content h2{max-width:420px;font-size:clamp(1.7rem,5.4vw,2.7rem);font-weight:500;line-height:1.04;text-wrap:balance}
 .family-script{font:400 clamp(1.6rem,5.4vw,2.7rem)/1.12 "Great Vibes",cursive;color:var(--gold)}
