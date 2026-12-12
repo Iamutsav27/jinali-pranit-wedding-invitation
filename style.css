@@ -64,10 +64,9 @@ body:not(.entered){overflow:hidden}
 .intro .scene-shade{background:linear-gradient(#07152278,#07152220 40%,#06152290)}
 .intro-content{top:0;left:0;width:100%;height:100%;padding:max(clamp(62px,9dvh,90px),calc(env(safe-area-inset-top) + 24px)) 5% clamp(88px,13dvh,130px);justify-content:flex-start;gap:clamp(8px,1.5dvh,15px)}
 .invocation{font-size:clamp(1rem,4vw,1.45rem);color:var(--gold)}
-.jp-mark{position:relative;width:min(80vw,280px);height:clamp(125px,35vw,160px);display:flex;align-items:center;justify-content:center;overflow:visible;filter:drop-shadow(0 2px 9px #e8bc7155)}
-.jp-letters{display:block;flex:none;overflow:visible;padding:12px 24px 18px;font:400 clamp(5.5rem,25vw,6.9rem)/1.1 "Great Vibes Local","Great Vibes","Apple Chancery",cursive;color:#f5d69b;text-shadow:0 1px 0 #fff1c5,0 3px 8px #42270b75;white-space:nowrap}
+.jp-mark{position:relative;width:min(80vw,280px);height:clamp(145px,48vw,195px);display:flex;align-items:center;justify-content:center;overflow:visible;filter:drop-shadow(0 2px 9px #e8bc7155)}
+.jp-mark img{display:block;width:100%;height:100%;object-fit:contain}
 .intro .jp-mark{width:clamp(160px,47vw,195px);height:clamp(98px,27vw,115px)}
-.intro .jp-letters{font-size:clamp(4.1rem,18vw,5rem);padding:8px 18px 13px}
 .intro-title{max-width:330px;font-size:clamp(2.25rem,8vw,3.5rem);font-weight:500;line-height:.98;letter-spacing:.035em;text-transform:uppercase}
 .intro-content .intro-title{margin-top:auto}
 .intro-date{font-size:clamp(1.2rem,4vw,1.7rem);letter-spacing:.15em;color:var(--gold)}
@@ -129,11 +128,15 @@ body:not(.entered){overflow:hidden}
 .event-backdrop{position:absolute;z-index:-4;inset:0;background-size:cover;background-position:center center;transform:scale(1.025);animation:event-drift 14s ease-in-out infinite alternate;will-change:transform}
 .event-ganesh .event-backdrop{background-image:url("./assets/event-ganesh-pooja.jpg")}
 .event-mandap .event-backdrop{background-image:url("./assets/event-mandap-muhurt.jpg")}
+.event-haldi .event-backdrop{background-image:url("./assets/event-haldi.jpg")}
 .event-garba .event-backdrop{background-image:url("./assets/event-raas-garba.jpg")}
 .event-varmala .event-backdrop{background-image:url("./assets/event-varmala.jpg")}
 .event-hast .event-backdrop{background-image:url("./assets/event-hast-melap.jpg")}
 @keyframes event-drift{to{transform:scale(1.065) translateY(-.4%)}}
 .event-scene .scene-shade{background:linear-gradient(#04111ecf 0%,#061626a6 43%,#0616262b 64%,transparent 84%)}
+.event-haldi .scene-shade{background:linear-gradient(#4b2a10c7 0%,#542d10b3 39%,#52300c20 67%,transparent 84%)}
+.event-haldi .event-number,.event-haldi .event-kicker{color:#fff4d8}
+.event-haldi .event-time{background:#5b330d5e}
 .event-content{top:5%;height:54%;gap:clamp(5px,1dvh,11px)}
 .event-number{font:600 clamp(.78rem,2.5vw,1rem)/1 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:#e8c887}
 .event-kicker{font:400 clamp(1.45rem,5.8vw,2.4rem)/1.1 "Great Vibes Local","Great Vibes",cursive;color:#ffdfa2}
@@ -236,6 +239,7 @@ body[lang="gu"] .event-kicker{font:500 clamp(1rem,3.7vw,1.55rem)/1.25 var(--gu)}
 body[lang="gu"] .event-content h2{font:500 clamp(2.6rem,10vw,4.6rem)/1.12 var(--gu)}
 body[lang="gu"] .event-date{font-size:clamp(1.1rem,4vw,1.8rem)}
 body[lang="gu"] .event-time{font-size:clamp(1.2rem,4.5vw,1.9rem);letter-spacing:0}
-@media(max-height:680px){.content-zone{top:4%;height:58%}.couple-story .content-zone{top:3%;height:64%;gap:clamp(5px,1dvh,8px)}.ganesh-mantra{font-size:clamp(.73rem,2.6vw,.94rem)}.families-request{font-size:clamp(.92rem,3.1vw,1.15rem)}.person-block h2{font-size:clamp(2rem,7vw,3rem)}.person-block p{font-size:clamp(.82rem,2.4vw,1rem)}.couple-names span{font-size:clamp(3.5rem,13vw,5.5rem)}.event-content{top:4%;height:56%;gap:4px}.event-content h2{font-size:clamp(3.1rem,11vw,4.8rem)}.closing .content-zone{top:3%;height:64%;gap:6px}.closing-actions button{min-height:38px}.rsvp-content{top:3%;height:70%;gap:4px}.rsvp-content h2{font-size:clamp(2.25rem,7.6vw,3.4rem)}.rsvp-button{min-height:44px}.photo-mission{margin-top:7px;padding:10px 12px}.intro-content{gap:8px}}
+@media(max-height:680px){.content-zone{top:4%;height:58%}.couple-story .content-zone{top:3%;height:64%;gap:clamp(5px,1dvh,8px)}.ganesh-mantra{font-size:clamp(.73rem,2.6vw,.94rem)}.families-request{font-size:clamp(.92rem,3.1vw,1.15rem)}.person-block h2{font-size:clamp(2rem,7vw,3rem)}.person-block p{font-size:clamp(.82rem,2.4vw,1rem)}.couple-names span{font-size:clamp(3.5rem,13vw,5.5rem)}.event-content{top:4%;height:56%;gap:4px}.event-content h2{font-size:clamp(3.1rem,11vw,4.8rem)}.closing .content-zone{top:3%;height:64%;gap:6px}.closing-actions button{min-height:38px}.rsvp-content{top:3%;height:70%;gap:4px}.rsvp-content h2{font-size:clamp(2.25rem,7.6vw,3.4rem)}.rsvp-button{min-height:44px}.photo-mission{margin-top:7px;padding:10px 12px}.intro-content{gap:8px}.loading-content{gap:7px}.jp-mark-loading{width:185px;height:130px;margin-bottom:0}.loading-content h2{font-size:clamp(2.05rem,8.7vw,2.7rem)}.loading-date{font-size:1.15rem}.language-label{margin:0;font-size:1rem}.language-options button{min-height:39px;padding:7px 12px}.loading-status{min-height:19px;font-size:15px}.enter-button{min-height:43px;padding:9px 19px;font-size:14px}}
+@media(max-height:600px){.loading-content{gap:5px}.jp-mark-loading{width:170px;height:110px}.loading-content h2{font-size:2rem}.loading-date{font-size:1.05rem}}
 @media(max-width:380px){.chandelier{transform:scale(.7);transform-origin:top}.chandelier-right{transform:scale(.6)}.closing-actions{gap:6px}}
 @media(prefers-reduced-motion:reduce){.story{transition:none}.layer,.walking-track,.walking-track img,.petal,.swipe-hint,.chandelier i,.candles i:before,.terrace-lights,.day-number,.event-backdrop,.door-content h2{animation:none!important}.reveal{opacity:1;filter:none;transform:none;transition:none}.gateway-world{transform:none}.gate-leaf,.petals,.fireworks{display:none}}

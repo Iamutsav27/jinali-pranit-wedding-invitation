@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" fill="none" role="img" aria-labelledby="title">
+  <title id="title">JP monogram</title>
+  <defs>
+    <linearGradient id="gold" x1="52" y1="46" x2="380" y2="307" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff2c8"/>
+      <stop offset=".43" stop-color="#f6d899"/>
+      <stop offset="1" stop-color="#d4a969"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M217 48c-35-16-96 10-115 46-9 18-2 34 12 31 13-3 21-21 15-39-4-13-13-19-24-16" stroke-width="4.1"/>
+    <path d="M177 53c20-6 53-8 77 0" stroke-width="3.5"/>
+    <path d="M207 50c-14 67-31 143-64 199-29 50-72 68-96 43-20-21-5-61 31-84 30-20 69-26 106-20" stroke-width="5.2"/>
+    <path d="M260 57c-9 57-22 126-40 189-9 31-16 57-14 76" stroke-width="5.1"/>
+    <path d="M258 57c32-20 81-18 98 11 14 25-1 53-30 67-28 13-56 16-89 4" stroke-width="5.1"/>
+    <path d="M235 139c23-8 59-4 75 14 17 20 7 43-12 54-20 12-42 5-46-10-3-12 5-22 16-22 10 0 16 8 12 16" stroke-width="4.4"/>
+    <path d="M143 253c48-26 81-22 111-6 27 15 58 18 86 5 16-8 29-19 38-30" stroke-width="2.6"/>
+  </g>
+</svg>
